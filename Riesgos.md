@@ -51,6 +51,7 @@ _lista riesgos positivos u oportunidades_
 El análisis cuantitativo se llevará a cabo a través de la matriz de cuantificación de riesgos.
 
 | Severidad\Probabilidad | Muy probable | Probable | Improbable |
+| --- | --- | --- | --- |  
 | Catastrófico | _Alto_ | _Alto_ | _Medio_ |
 | Critico | _Alto_ | _Medio_ | _Bajo_ |
 | Marginal | _Medio_ | _Bajo_ | _Bajo_ |
