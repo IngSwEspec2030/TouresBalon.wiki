@@ -53,7 +53,8 @@ _lista riesgos positivos u oportunidades_
 
 | Código | Riesgo | Probabilidad | Impacto | Acciones |
 | --- | --- | --- | --- | --- |
-| O001 |  | PROBABLE | ALTO |  |
+| O001 | El diseño de una arquitectura que facilite la hiper-escalabilidad habilitará el crecimiento comercial de Toures Balón | PROBABLE | ALTO | El equipo se centrará en el diseño de una arquitectura que se ajuste a los requerimientos de negocio enfocandose en la escalabilidad y disponibilidad de la aplicación. |
+| O002 | Crecimiento del sector de turismo post covid-19 | PROBABLE | ALTO | La salida al mercado de una aplicación 100% digital con capacidades diferenciales a la competencia en un momento en el que la demanda de planes de viajes de viaje aumente considerablemente. El equipo trabajará en una solución fácilmente extensible que se adapta a las nuevas regulaciones y requerimientos de los usuarios en un mundo post-covid. |
 
 ## Análisis cuantitativo de los riesgos
 
@@ -80,7 +81,8 @@ Tabla de exposición al riesgo global:
 | A006 | Dependencias del proyecto | 50% | --% | 30% |
 | A007 | Falta de habilidades | --% | 30% | 20% |
 | A008 | Diseño y arquitectura inapropiadas | --% | 20% | 10% |
-| A009 | Deuda Técnica | --% | 20% | 20% |
+| O001 | El diseño de una arquitectura que facilite la hiper-escalabilidad habilitará el crecimiento comercial de Toures Balón | --% | 50% | 30% |
+| O002 | Crecimiento del sector de turismo post covid-19 | --% | 30% | 20% |
 
 ## Planificación de respuesta a los riesgos
 
