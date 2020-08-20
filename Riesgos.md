@@ -39,6 +39,8 @@ _Lista de riesgos negativos o amenazas_
 | Código | Riesgo | Probabilidad | Impacto | Calif. del riesgo | Acciones de mitigación |
 | --- | --- | --- | --- | --- | --- | 
 | A001 | Alcance del proyecto es muy ambicioso | PROBABLE | Catastrófico | ALTO | Es necesario mitigar el riesgo o si ya se mitigó comunicar claramente a los patrocinadores |
+| A002 | Inflación de requisitos | PROBABLE | Critico | ALTO | A medida que el proyecto avanza, surgen más y más características que no se identificaron al comienzo del proyecto y que amenazan las estimaciones y los plazos. Los cambios y la inflación de requisitos se aceptan como un hecho de los proyectos de software. En lugar de utilizar mecanismos de supresión de cambios, se programan sesiones de priorización que permiten que se realicen cambios que valgan la pena y que las características inicialmente previstas sean reemplazadas si la empresa da su autorización. |
+| A003 | El personal clave sale del proyecto llevándose información crítica que retrasa o descarrila significativamente el proyecto. | IMPROBABLE | Critico | ALTO | Utilizar técnicas de intercambio de información como la programación por pares, la propiedad de código común y la presentación de informes frecuentes en reuniones diarias específicamente para reducir el "factor de bus". Cuando este "factor de autobús" (el impacto en el proyecto de un miembro clave golpeado por un autobús) se reduce, varios miembros del equipo comparten información clave y el riesgo debido a la rotación de empleados es pequeño. |
 
 _lista riesgos positivos u oportunidades_
 
