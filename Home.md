@@ -3,3 +3,12 @@ Somos una agencia de viajes especializada en planes turísticos donde el eje cen
 A través de nuestro excelente portafolio de servicio, queremos lograr un posicionamiento y un respeto en el mercado nacional como integrador de paquetes turísticos relacionados con el deporte.
 
 Para mayor información de la implementación de este proyecto puede visitar el repositorio de [PICA](https://github.com/alejandro56664/aes-pica-final)
+
+## Contenido
+- [Equipo](https://github.com/IngSwEspec2030/TouresBalon/wiki/Equipo)
+- [Propuesta de valor](https://github.com/IngSwEspec2030/TouresBalon/wiki/Propuesta-de-valor)
+- [Requisitos](https://github.com/IngSwEspec2030/TouresBalon/wiki/Requisitos-del-sistema)
+- [Detalle historias de usuario](https://github.com/IngSwEspec2030/TouresBalon/wiki/Historias-de-usuario)
+- [Gestión del presupuesto](https://github.com/IngSwEspec2030/TouresBalon/wiki/Plan-de-Gesti%C3%B3n-de-Presupuesto)
+- [Gestión de riesgos](https://github.com/IngSwEspec2030/TouresBalon/wiki/Riesgos)
+- [Interfaces del sistema](#)
