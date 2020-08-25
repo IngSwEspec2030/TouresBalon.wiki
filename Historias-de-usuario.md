@@ -61,13 +61,13 @@ proporciona al equipo un acuerdo explícito que le permite "rechazar" la aceptac
 En el caso particular del proyecto realizado por el equipo Arquitectonicos, se construyo en equipo la siguiente definición de listo:
 
 - La historia cumple con el criterio INVEST
-- La historia paso por el proceso de las 3 C
-- La historia es entendida por todo el equipo
+- La historia pasó por el proceso de las 3 C
+- La historia fue entendida por todo el equipo
 
 
 ## Definición de terminado
 
-En el caso particular del proyecto realizado por el equipo Arquitectonicos, se construyo en equipo la siguiente definición de terminado:
+En el caso particular del proyecto realizado por el equipo Arquitectónicos, se construyo en equipo la siguiente definición de terminado:
 
 - La historia supera las pruebas unitarias de desarrollador
 - La historia supera las pruebas de QA en un ambiente de preproducción
@@ -80,13 +80,13 @@ A continuación se presentan en una tabla en orden de prioridad para el negocio 
 
 | Código | Prioridad | Titulo | Contenido | Criterios de aceptación | Puntuación | Pivote? |
 | --- | --- | --- | --- | --- | --- | --- |
-| HU001 | 100 | Diseño UX Lista de Planes | Como "Usuario del portal de Toures Balón" quiero ver la lista de planes disponibles para seleccionar el que mas se adecua a mis necesidades | Criterios | 3 | No |
-| HU002 | 200 | Servicio Consulta de Planes | Como Gerente de Toures Balón quiero que los clientes puedan consultar los planes creados en la plataforma en tiempo real para fortalecer el canal de venta digital | Criterios | 5 | No |
-| HU003 | 300 | Diseño UX Módulo de Reserva | Como "Usuario del portal de Toures Balón" quiero ... para ... | Criterios | 2 | No |
-| HU004 | 400 | Servicio Crear Reserva | Como Gerente de Toures Balón quiero que los clientes puedan crear reservas automáticamente en la plataforma con para simplificar el proceso de venta mediante la autogestión de usuarios.| Criterios | 5 | No |
-| HU005 | 500 | Diseño UX Pagos | Como "Usuario del portal de Toures Balón" quiero acceder a un formulario con la información estricamente necesaria para realizar el pago del plan seleccionado para completar la compra | Criterios | 3 | No |
-| HU006 | 600 | Servicio de Realizar Pagos | Como Gerente de Toures Balón quiero que los clientes puedan realizar sus pagos automáticamente en la plataforma con fácil integración a servicios de terceros para simplificar el proceso de venta mediante la autogestión de usuarios. | Criterios | 5 | No |
-| HU007 | 700 | UX Compra Exitosa | Como "Cliente de Toures Balón" quiero recibir retroalimentación para saber si la compra que se realizó en la plataforma fue exitosa | Criterios | 2 | No |
+| HU001 | 100 | Diseño UX Lista de Planes | Como "Usuario del portal de Toures Balón" quiero ver la lista de planes disponibles para seleccionar el que mas se adecua a mis necesidades | La lista de planes deben aparecer en la página principal del portal. Cada ítem de la lista debe mostrar información relevante para el usuario: Precio, lo que incluye, si hace parte de una promoción y una fotografía llamativa. Cuando de de click debe llevar a la pantalla de Reserva | 3 | No |
+| HU002 | 200 | Servicio Consulta de Planes | Como Gerente de Toures Balón quiero que los clientes puedan consultar los planes creados en la plataforma en tiempo real para fortalecer el canal de venta digital | Como servicio de consulta debe responder en tiempos menores a 3 segundos. Debe tener como interfaz una API REST con contenido de tipo JSON | 5 | No |
+| HU003 | 300 | Diseño UX Módulo de Reserva | Como "Usuario del portal de Toures Balón" quiero tener la capacidad de realizar reservas para garantizar la disponibilidad del recurso (Plan, Hotel, Transporte, Entrada al espectáculo) | Debe permitir hacer la reserva en menos de 3 clicks | 2 | No |
+| HU004 | 400 | Servicio Crear Reserva | Como Gerente de Toures Balón quiero que los clientes puedan crear reservas automáticamente en la plataforma con para simplificar el proceso de venta mediante la autogestión de usuarios.| Como servicio de consulta debe responder en tiempos menores a 3 segundos. Debe tener como interfaz una API REST con contenido de tipo JSON| 5 | No |
+| HU005 | 500 | Diseño UX Pagos | Como "Usuario del portal de Toures Balón" quiero acceder a un formulario con la información estrictamente necesaria para realizar el pago del plan seleccionado para completar la compra | Debe permitir realizar el pago en menos de 3 clicks| 3 | No |
+| HU006 | 600 | Servicio de Realizar Pagos | Como Gerente de Toures Balón quiero que los clientes puedan realizar sus pagos automáticamente en la plataforma con fácil integración a servicios de terceros para simplificar el proceso de venta mediante la autogestión de usuarios. | Como servicio de consulta debe responder en tiempos menores a 3 segundos. Debe tener como interfaz una API REST con contenido de tipo JSON| 5 | No |
+| HU007 | 700 | UX Compra Exitosa | Como "Cliente de Toures Balón" quiero recibir retroalimentación para saber si la compra que se realizó en la plataforma fue exitosa | Debe mostrar claramente el resultado de la operación | 2 | No |
 | HU008 | 800 | UX Compra Falla | Como "Cliente de Toures Balón" quiero recibir retroalimentación para saber si la compra que se realizó en la plataforma tuvo un problema. | Debe mostrar claramente cuál fue el origen de la falla en términos de negocio. Evitar mostrar errores técnicos (Ej: conexión a base de datos, etc) | 1 | Si |
 
 Fuente: https://www.agilealliance.org/agile101/agile-glossary/
