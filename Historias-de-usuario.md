@@ -78,6 +78,15 @@ En el caso particular del proyecto realizado por el equipo Arquitectonicos, se c
 
 A continuación se presentan en una tabla en orden de prioridad para el negocio la lista de historias de usuario definidas para el proyecto. La estimación se realiza utilizando puntos de historia, obtenidos a través de un ejercicio de planning poker.
 
-| Código | Contenido | Puntuación | Pivote? |
-| --- | --- | --- | --- |
-| HU001 | Como "Usuario del portal de Toures Balón" quiero ... para ... | 1 | No |
+| Código | Prioridad | Titulo | Contenido | Criterios de aceptación | Puntuación | Pivote? |
+| --- | --- | --- | --- | --- | --- | --- |
+| HU001 | 100 | Diseño UX Lista de Planes | Como "Usuario del portal de Toures Balón" quiero ver la lista de planes disponibles para seleccionar el que mas se adecua a mis necesidades | Criterios | 3 | No |
+| HU002 | 200 | Servicio Consulta de Planes | Como Gerente de Toures Balón quiero que los clientes puedan consultar los planes creados en la plataforma en tiempo real para fortalecer el canal de venta digital | Criterios | 5 | No |
+| HU003 | 300 | Diseño UX Módulo de Reserva | Como "Usuario del portal de Toures Balón" quiero ... para ... | Criterios | 2 | No |
+| HU004 | 400 | Servicio Crear Reserva | Como Gerente de Toures Balón quiero que los clientes puedan crear reservas automáticamente en la plataforma con para simplificar el proceso de venta mediante la autogestión de usuarios.| Criterios | 5 | No |
+| HU005 | 500 | Diseño UX Pagos | Como "Usuario del portal de Toures Balón" quiero acceder a un formulario con la información estricamente necesaria para realizar el pago del plan seleccionado para completar la compra | Criterios | 3 | No |
+| HU006 | 600 | Servicio de Realizar Pagos | Como Gerente de Toures Balón quiero que los clientes puedan realizar sus pagos automáticamente en la plataforma con fácil integración a servicios de terceros para simplificar el proceso de venta mediante la autogestión de usuarios. | Criterios | 5 | No |
+| HU007 | 700 | UX Compra Exitosa | Como "Cliente de Toures Balón" quiero recibir retroalimentación para saber si la compra que se realizó en la plataforma fue exitosa | Criterios | 2 | No |
+| HU008 | 800 | UX Compra Falla | Como "Cliente de Toures Balón" quiero recibir retroalimentación para saber si la compra que se realizó en la plataforma tuvo un problema. | Debe mostrar claramente cuál fue el origen de la falla en términos de negocio. Evitar mostrar errores técnicos (Ej: conexión a base de datos, etc) | 1 | Si |
+
+Fuente: https://www.agilealliance.org/agile101/agile-glossary/
