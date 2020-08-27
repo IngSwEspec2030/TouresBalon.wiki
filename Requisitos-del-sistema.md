@@ -1,5 +1,3 @@
-# Requisitos del sistema
-
 ## Contenido
 - [Objetivos detallados](#Objetivos-detallados)
   * [Actores roles y responsabilidades](#Actores-roles-y-responsabilidades)
