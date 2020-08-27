@@ -13,5 +13,6 @@ Para mayor información de la implementación de este proyecto puede visitar el 
 - [Gestión de riesgos](https://github.com/IngSwEspec2030/TouresBalon/wiki/Riesgos)
 - [Interfaces del sistema](https://github.com/IngSwEspec2030/TouresBalon/wiki/Interfaces-del-sistema)
 
+## Contenido adicional
 - El resumen de todas las actas de reunión se puede encontrar [aquí](https://github.com/IngSwEspec2030/TouresBalon/tree/master/documentos/actas-trabajo)
 - Todos los documentos fuentes del SPMP se pueden encontrar [aquí](https://github.com/IngSwEspec2030/TouresBalon/tree/master/documentos)
