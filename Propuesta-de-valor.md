@@ -12,6 +12,6 @@ A través de nuestro excelente portafolio de servicio, queremos lograr un posici
 
 ## Lean canvas
 
-![alt text](https://github.com/IngSwEspec2030/TouresBalon/blob/master/documentos/Canvas%20toures%20balon.PNG?raw=true)
+![alt text](https://github.com/jsvq85/imagenes/blob/master/canvas.png?raw=true)
 
 Fuente: https://canvanizer.com/canvas/wFXGQHWhBl5uk
