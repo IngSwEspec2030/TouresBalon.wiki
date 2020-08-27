@@ -1,5 +1,3 @@
-# Historias de usuario
-
 En esta sección se encuentra todo lo relacionado para la realización del proyecto de manera ágil utilizando un desglose de tareas usando historias de usuario, ademas del marco teórico y principios usados para su definición.
 
 ## Contenido
