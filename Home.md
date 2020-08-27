@@ -11,6 +11,7 @@ Para mayor información de la implementación de este proyecto puede visitar el 
 - [Detalle historias de usuario](https://github.com/IngSwEspec2030/TouresBalon/wiki/Historias-de-usuario)
 - [Gestión del presupuesto](https://github.com/IngSwEspec2030/TouresBalon/wiki/Plan-de-Gesti%C3%B3n-de-Presupuesto)
 - [Gestión de riesgos](https://github.com/IngSwEspec2030/TouresBalon/wiki/Riesgos)
-- [Interfaces del sistema](#)
+- [Interfaces del sistema](https://github.com/IngSwEspec2030/TouresBalon/wiki/Interfaces-del-sistema)
 
-El resumen de todas las actas de reunión se puede encontrar [Aquí](https://github.com/IngSwEspec2030/TouresBalon/tree/master/documentos/actas-trabajo)
+El resumen de todas las actas de reunión se puede encontrar [aquí](https://github.com/IngSwEspec2030/TouresBalon/tree/master/documentos/actas-trabajo)
+Todos los documentos fuentes del SPMP se pueden encontrar [aquí](https://github.com/IngSwEspec2030/TouresBalon/tree/master/documentos)
