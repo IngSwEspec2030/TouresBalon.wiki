@@ -12,3 +12,5 @@ Para mayor información de la implementación de este proyecto puede visitar el 
 - [Gestión del presupuesto](https://github.com/IngSwEspec2030/TouresBalon/wiki/Plan-de-Gesti%C3%B3n-de-Presupuesto)
 - [Gestión de riesgos](https://github.com/IngSwEspec2030/TouresBalon/wiki/Riesgos)
 - [Interfaces del sistema](#)
+
+El resumen de todas las actas de reunión se puede encontrar [Aquí](https://github.com/IngSwEspec2030/TouresBalon/tree/master/documentos/actas-trabajo)
