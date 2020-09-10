@@ -7,3 +7,4 @@ Aquí puede encontrar acceso a las entregas realizadas:
 - [Entrega 2 - Código Fuente Back - End](https://github.com/IngSwEspec2030/TouresBalon/tree/back-end)
 - [Entrega 2 - Código Fuente Front - End](https://github.com/IngSwEspec2030/TouresBalon/tree/front-end)
 - [Entrega 2 - Reporte Gerencial](https://github.com/IngSwEspec2030/TouresBalon/blob/master/documentos/reportes-gerenciales/reporte-02.pdf)
+- [Entrega 2 - Video Demo](https://github.com/IngSwEspec2030/TouresBalon/blob/master/documentos/entregas/demo.mp4)
