@@ -5,13 +5,17 @@ A través de nuestro excelente portafolio de servicio, queremos lograr un posici
 Para mayor información de la implementación de este proyecto puede visitar el repositorio de [PICA](https://github.com/alejandro56664/aes-pica-final)
 
 ## Contenido
-- [Equipo](https://github.com/IngSwEspec2030/TouresBalon/wiki/Equipo)
-- [Propuesta de valor](https://github.com/IngSwEspec2030/TouresBalon/wiki/Propuesta-de-valor)
-- [Requisitos](https://github.com/IngSwEspec2030/TouresBalon/wiki/Requisitos-del-sistema)
-- [Detalle historias de usuario](https://github.com/IngSwEspec2030/TouresBalon/wiki/Historias-de-usuario)
-- [Gestión del presupuesto](https://github.com/IngSwEspec2030/TouresBalon/wiki/Plan-de-Gesti%C3%B3n-de-Presupuesto)
-- [Gestión de riesgos](https://github.com/IngSwEspec2030/TouresBalon/wiki/Riesgos)
-- [Interfaces del sistema](https://github.com/IngSwEspec2030/TouresBalon/wiki/Interfaces-del-sistema)
+- [01. Equipo de Trabajo](https://github.com/IngSwEspec2030/TouresBalon/wiki/01.-Equipo-de-Trabajo)
+- [02. Propuesta de Valor](https://github.com/IngSwEspec2030/TouresBalon/wiki/02.-Propuesta-de-Valor)
+- [03. Estructura de Desglose de Trabajo (WBS)](https://github.com/IngSwEspec2030/TouresBalon/wiki/03.-Estructura-de-Desglose-de-Trabajo-(WBS))
+- [04. Plan de Gestión de Presupuesto](https://github.com/IngSwEspec2030/TouresBalon/wiki/04.-Plan-de-Gesti%C3%B3n-de-Presupuesto)
+- [05. Gestión de Riesgos](https://github.com/IngSwEspec2030/TouresBalon/wiki/05.-Gesti%C3%B3n-de-Riesgos)
+- [06. Requisitos del Sistema](https://github.com/IngSwEspec2030/TouresBalon/wiki/06.-Requisitos-del-Sistema)
+- [07. Historias de Usuario](https://github.com/IngSwEspec2030/TouresBalon/wiki/07.-Historias-de-Usuario)
+- [08.-Interfaces del Sistema](https://github.com/IngSwEspec2030/TouresBalon/wiki/08.-Interfaces-del-Sistema)
+- [09. Diseño Técnico de la Solución](https://github.com/IngSwEspec2030/TouresBalon/wiki/09.-Dise%C3%B1o-T%C3%A9cnico-de-la-Soluci%C3%B3n)
+- []()
+- []()
 
 ## Contenido adicional
 - Para revisar las entregas puede ir directamente [aquí](https://github.com/IngSwEspec2030/TouresBalon/wiki/Entregas)
