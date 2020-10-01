@@ -1,1 +1,0 @@
-![](https://github.com/germancubillos/holamundo/blob/master/EquipoArquitectonicos3.jpg)
