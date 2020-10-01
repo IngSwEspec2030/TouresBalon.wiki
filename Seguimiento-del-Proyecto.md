@@ -44,5 +44,6 @@ A continuación se puede observar el comportamiento que tiene el equipo a lo lar
 
 ## Proyecto Fase 1
 
-A continuación, se observa el desempeño que obtuvo el equipo a lo largo de esta primera fase. 
+A continuación, se observa el desempeño que obtuvo el equipo a lo largo de esta primera fase. Al ser un equipo nuevo se ve como en el primer sprint cumplio con el objetivo pero realizando esfuerzos en los ulimos dos dias del sprint vs lo planeado. Sin embargo al avanzar sobre la fase y al realizar mejoras continuas se peude observar como el equipo logra mejorar sprint tras sprint el ritmo de trabajo. 
+
 ![](https://github.com/IngSwEspec2030/TouresBalon/blob/master/documentos/BurnDowChart/BDC_PROYECTO_FASE1.jpg)
