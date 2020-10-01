@@ -14,8 +14,8 @@ Para mayor información de la implementación de este proyecto puede visitar el 
 - [07. Historias de Usuario](https://github.com/IngSwEspec2030/TouresBalon/wiki/07.-Historias-de-Usuario)
 - [08.-Interfaces del Sistema](https://github.com/IngSwEspec2030/TouresBalon/wiki/08.-Interfaces-del-Sistema)
 - [09. Diseño Técnico de la Solución](https://github.com/IngSwEspec2030/TouresBalon/wiki/09.-Dise%C3%B1o-T%C3%A9cnico-de-la-Soluci%C3%B3n)
-- []()
-- []()
+- [10. Seguimiento del Proyecto](https://github.com/IngSwEspec2030/TouresBalon/wiki/10.-Seguimiento-del-Proyecto)
+- [11. Postmortem](https://github.com/IngSwEspec2030/TouresBalon/wiki/11.-Postmortem)
 
 ## Contenido adicional
 - Para revisar las entregas puede ir directamente [aquí](https://github.com/IngSwEspec2030/TouresBalon/wiki/Entregas)
